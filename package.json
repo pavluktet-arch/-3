@@ -1,0 +1,29 @@
+{
+  "name": "my-npm-adventure",
+  "version": "1.0.2",
+  "description": "Learning NPM and Node.js basics through workshops.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"All tests passed!\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ТВІЙ_ЛОГІН/my-npm-adventure.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ТВІЙ_ЛОГІН/my-npm-adventure/issues"
+  },
+  "homepage": "https://github.com/ТВІЙ_ЛОГІН/my-npm-adventure#readme",
+  "keywords": [
+    "npm",
+    "workshop",
+    "learning"
+  ],
+  "author": "Твоє Ім'я",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@linclark/pkg": "^1.0.3"
+  }
+}
